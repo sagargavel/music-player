@@ -1,5 +1,4 @@
 <div align="center">
-  
 
   <br />
   <br />
@@ -44,3 +43,6 @@ git clone https://github.com/sagargavel/music-player.git
 ### License
 
 This project is **free to use** and does not contains any license.
+## contact 
+linkedin - www.linkedin.com/in/sagargavel
+
